@@ -1,3 +1,9 @@
+# [accounts-seed-vault-extension@1.0.0-canary.5](https://github.com/mithiraj95/wallet-provider-extensions/compare/accounts-seed-vault-extension@1.0.0-canary.4...accounts-seed-vault-extension@1.0.0-canary.5) (2026-11-30)
+
+### Features
+
+- **keystore-seed-vault:** add Android Seed Vault SDK native module and bindings ([#7](https://github.com/mithiraj95/wallet-provider-extensions/issues/7)) ([5f315b4](https://github.com/mithiraj95/wallet-provider-extensions/commit/5f315b453266997af9bd75955d86ff8f3e939046))
+
 # [accounts-seed-vault-extension@1.0.0-canary.4](https://github.com/mithiraj95/wallet-provider-extensions/compare/accounts-seed-vault-extension@1.0.0-canary.3...accounts-seed-vault-extension@1.0.0-canary.4) (2026-11-29)
 
 ### Bug Fixes
